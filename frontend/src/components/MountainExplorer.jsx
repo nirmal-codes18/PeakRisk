@@ -11,18 +11,57 @@ import {
   Globe,
   CalendarDays,
   ShieldCheck,
-  Footprints,
   Compass,
+  TrendingUp,
+  Users,
+  Activity,
+  Skull,
+  Footprints,
 } from "lucide-react";
+import {
+  ResponsiveContainer,
+  CartesianGrid,
+  XAxis,
+  YAxis,
+  Tooltip,
+  BarChart,
+  Bar,
+  LineChart,
+  Line,
+} from "recharts";
 import api from "../services/api";
+
+const isTrue = (value) =>
+  value === true || value === 1 || value === "1" || value === "true";
+
+const isSuccessful = (expedition) =>
+  isTrue(expedition.success1) ||
+  isTrue(expedition.success2) ||
+  isTrue(expedition.success3) ||
+  isTrue(expedition.success4);
+
+const seasonName = (season) => {
+  const seasons = {
+    1: "Spring",
+    2: "Summer",
+    3: "Autumn",
+    4: "Winter",
+  };
+
+  return seasons[season] || "N/A";
+};
 
 function MountainExplorer() {
   const [mountains, setMountains] = useState([]);
   const [selectedMountain, setSelectedMountain] = useState(null);
   const [expeditions, setExpeditions] = useState([]);
+  const [members, setMembers] = useState([]);
+  const [membersAvailable, setMembersAvailable] = useState(false);
+
   const [search, setSearch] = useState("");
   const [region, setRegion] = useState("all");
   const [sort, setSort] = useState("default");
+
   const [loading, setLoading] = useState(true);
   const [detailLoading, setDetailLoading] = useState(false);
   const [error, setError] = useState("");
@@ -71,21 +110,47 @@ function MountainExplorer() {
   const openMountain = async (mountain) => {
     setSelectedMountain(mountain);
     setExpeditions([]);
+    setMembers([]);
+    setMembersAvailable(false);
     setDetailLoading(true);
 
-    try {
-      const response = await api.get(
+    const [expeditionResult, memberResult] = await Promise.allSettled([
+      api.get(
         `/expeditions/mountain/${encodeURIComponent(mountain.peakId)}`
-      );
+      ),
+      api.get(
+        `/members/mountain/${encodeURIComponent(mountain.peakId)}`
+      ),
+    ]);
+
+    if (expeditionResult.status === "fulfilled") {
       setExpeditions(
-        Array.isArray(response.data) ? response.data : []
+        Array.isArray(expeditionResult.value.data)
+          ? expeditionResult.value.data
+          : []
       );
-    } catch (err) {
-      console.error("Expedition details error:", err);
+    } else {
+      console.error(
+        "Expedition details error:",
+        expeditionResult.reason
+      );
       setExpeditions([]);
-    } finally {
-      setDetailLoading(false);
     }
+
+    if (memberResult.status === "fulfilled") {
+      setMembers(
+        Array.isArray(memberResult.value.data)
+          ? memberResult.value.data
+          : []
+      );
+      setMembersAvailable(true);
+    } else {
+      console.error("Member details error:", memberResult.reason);
+      setMembers([]);
+      setMembersAvailable(false);
+    }
+
+    setDetailLoading(false);
   };
 
   useEffect(() => {
@@ -99,13 +164,79 @@ function MountainExplorer() {
   if (selectedMountain) {
     const mountain = selectedMountain;
 
-    const successfulExpeditions = expeditions.filter(
-      (expedition) =>
-        expedition.success1 ||
-        expedition.success2 ||
-        expedition.success3 ||
-        expedition.success4
+    const successfulExpeditions = expeditions.filter(isSuccessful);
+    const unsuccessfulExpeditions =
+      expeditions.length - successfulExpeditions.length;
+
+    const successRate =
+      expeditions.length > 0
+        ? (successfulExpeditions.length / expeditions.length) * 100
+        : 0;
+
+    const successfulSummits = members.filter((member) =>
+      isTrue(member.summitSuccess)
     ).length;
+
+    const memberDeaths = members.filter((member) =>
+      isTrue(member.death)
+    ).length;
+
+    const totalMembers = members.length;
+
+    const yearlyMap = {};
+
+    expeditions.forEach((item) => {
+      const year = item.expeditionYear;
+
+      if (!year) return;
+
+      if (!yearlyMap[year]) {
+        yearlyMap[year] = {
+          year: Number(year),
+          expeditions: 0,
+          successful: 0,
+          unsuccessful: 0,
+        };
+      }
+
+      yearlyMap[year].expeditions += 1;
+
+      if (isSuccessful(item)) {
+        yearlyMap[year].successful += 1;
+      } else {
+        yearlyMap[year].unsuccessful += 1;
+      }
+    });
+
+    const yearlyData = Object.values(yearlyMap).sort(
+      (a, b) => a.year - b.year
+    );
+
+    const outcomeData = [
+      {
+        name: "Successful",
+        value: successfulExpeditions.length,
+      },
+      {
+        name: "No recorded success",
+        value: unsuccessfulExpeditions,
+      },
+    ];
+
+    const seasonMap = {};
+
+    expeditions.forEach((item) => {
+      const name = seasonName(item.season);
+
+      seasonMap[name] = (seasonMap[name] || 0) + 1;
+    });
+
+    const seasonData = Object.entries(seasonMap).map(
+      ([name, count]) => ({
+        season: name,
+        expeditions: count,
+      })
+    );
 
     return (
       <div className="mountain-explorer">
@@ -136,6 +267,7 @@ function MountainExplorer() {
           </div>
         </div>
 
+        {/* Mountain overview */}
         <div className="mountain-detail-stats">
           <div className="detail-stat-card">
             <Ruler />
@@ -158,9 +290,7 @@ function MountainExplorer() {
           <div className="detail-stat-card">
             <Compass />
             <span>Expeditions</span>
-            <strong>
-              {detailLoading ? "..." : expeditions.length}
-            </strong>
+            <strong>{detailLoading ? "..." : expeditions.length}</strong>
             <small>Historical records</small>
           </div>
 
@@ -168,12 +298,297 @@ function MountainExplorer() {
             <ShieldCheck />
             <span>Successful</span>
             <strong>
-              {detailLoading ? "..." : successfulExpeditions}
+              {detailLoading ? "..." : successfulExpeditions.length}
             </strong>
             <small>Successful expedition records</small>
           </div>
         </div>
 
+        {/* Mountain Intelligence */}
+        <div className="mountain-intelligence-heading">
+          <div>
+            <span className="eyebrow">
+              <Activity size={15} /> HISTORICAL DATA ANALYSIS
+            </span>
+            <h2>Mountain Intelligence</h2>
+            <p>
+              Historical expedition and climber statistics for this mountain.
+            </p>
+          </div>
+        </div>
+
+        {detailLoading ? (
+          <div className="explorer-message">
+            Calculating mountain intelligence...
+          </div>
+        ) : (
+          <>
+            <div className="mountain-intelligence-grid">
+              <div className="intelligence-card">
+                <div className="intelligence-card-icon">
+                  <TrendingUp />
+                </div>
+                <span>Expedition Success Rate</span>
+                <strong>
+                  {expeditions.length > 0
+                    ? `${successRate.toFixed(2)}%`
+                    : "N/A"}
+                </strong>
+                <small>
+                  {successfulExpeditions.length} successful out of{" "}
+                  {expeditions.length} expeditions
+                </small>
+              </div>
+
+              <div className="intelligence-card">
+                <div className="intelligence-card-icon">
+                  <Activity />
+                </div>
+                <span>Unsuccessful Records</span>
+                <strong>{unsuccessfulExpeditions}</strong>
+                <small>
+                  Expeditions without a recorded summit success
+                </small>
+              </div>
+
+              <div className="intelligence-card">
+                <div className="intelligence-card-icon">
+                  <Users />
+                </div>
+                <span>Recorded Climbers</span>
+                <strong>
+                  {membersAvailable ? totalMembers.toLocaleString("en-IN") : "N/A"}
+                </strong>
+                <small>Member records for this mountain</small>
+              </div>
+
+              <div className="intelligence-card">
+                <div className="intelligence-card-icon">
+                  <Skull />
+                </div>
+                <span>Recorded Member Deaths</span>
+                <strong>
+                  {membersAvailable ? memberDeaths.toLocaleString("en-IN") : "N/A"}
+                </strong>
+                <small>
+                  {membersAvailable
+                    ? "Deaths recorded in member records"
+                    : "Member statistics unavailable"}
+                </small>
+              </div>
+            </div>
+
+            <div className="mountain-intelligence-grid secondary">
+              <div className="intelligence-card">
+                <div className="intelligence-card-icon">
+                  <ShieldCheck />
+                </div>
+                <span>Successful Member Summits</span>
+                <strong>
+                  {membersAvailable
+                    ? successfulSummits.toLocaleString("en-IN")
+                    : "N/A"}
+                </strong>
+                <small>Members with recorded summit success</small>
+              </div>
+
+              <div className="intelligence-card">
+                <div className="intelligence-card-icon">
+                  <Footprints />
+                </div>
+                <span>Summit Participation Rate</span>
+                <strong>
+                  {membersAvailable && totalMembers > 0
+                    ? `${((successfulSummits / totalMembers) * 100).toFixed(2)}%`
+                    : "N/A"}
+                </strong>
+                <small>Successful members among recorded members</small>
+              </div>
+            </div>
+
+            {/* Expedition outcome chart */}
+            <div className="mountain-chart-grid">
+              <div className="mountain-chart-card">
+                <div className="mountain-chart-heading">
+                  <div>
+                    <h3>Expedition Outcomes</h3>
+                    <p>Historical success and other recorded outcomes</p>
+                  </div>
+                  <Activity size={20} />
+                </div>
+
+                {expeditions.length === 0 ? (
+                  <div className="explorer-message">
+                    No expedition data available for this chart.
+                  </div>
+                ) : (
+                  <ResponsiveContainer width="100%" height={280}>
+                    <BarChart
+                      data={outcomeData}
+                      margin={{ top: 15, right: 15, left: 0, bottom: 5 }}
+                    >
+                      <CartesianGrid
+                        strokeDasharray="3 3"
+                        stroke="#59402d"
+                      />
+                      <XAxis
+                        dataKey="name"
+                        stroke="#c0a58b"
+                        tick={{ fill: "#c0a58b", fontSize: 11 }}
+                      />
+                      <YAxis
+                        allowDecimals={false}
+                        stroke="#c0a58b"
+                        tick={{ fill: "#c0a58b", fontSize: 11 }}
+                      />
+                      <Tooltip
+                        contentStyle={{
+                          background: "#2b1d16",
+                          border: "1px solid #59402d",
+                          borderRadius: "10px",
+                          color: "#f7ebdd",
+                        }}
+                      />
+                      <Bar
+                        dataKey="value"
+                        name="Expeditions"
+                        fill="#e49a45"
+                        radius={[6, 6, 0, 0]}
+                      />
+                    </BarChart>
+                  </ResponsiveContainer>
+                )}
+              </div>
+
+              <div className="mountain-chart-card">
+                <div className="mountain-chart-heading">
+                  <div>
+                    <h3>Season Distribution</h3>
+                    <p>Expedition records by climbing season</p>
+                  </div>
+                  <CalendarDays size={20} />
+                </div>
+
+                {seasonData.length === 0 ? (
+                  <div className="explorer-message">
+                    No season data available.
+                  </div>
+                ) : (
+                  <ResponsiveContainer width="100%" height={280}>
+                    <BarChart
+                      data={seasonData}
+                      margin={{ top: 15, right: 15, left: 0, bottom: 5 }}
+                    >
+                      <CartesianGrid
+                        strokeDasharray="3 3"
+                        stroke="#59402d"
+                      />
+                      <XAxis
+                        dataKey="season"
+                        stroke="#c0a58b"
+                        tick={{ fill: "#c0a58b", fontSize: 11 }}
+                      />
+                      <YAxis
+                        allowDecimals={false}
+                        stroke="#c0a58b"
+                        tick={{ fill: "#c0a58b", fontSize: 11 }}
+                      />
+                      <Tooltip
+                        contentStyle={{
+                          background: "#2b1d16",
+                          border: "1px solid #59402d",
+                          borderRadius: "10px",
+                          color: "#f7ebdd",
+                        }}
+                      />
+                      <Bar
+                        dataKey="expeditions"
+                        name="Expeditions"
+                        fill="#bd6840"
+                        radius={[6, 6, 0, 0]}
+                      />
+                    </BarChart>
+                  </ResponsiveContainer>
+                )}
+              </div>
+            </div>
+
+            {/* Historical timeline */}
+            <div className="mountain-chart-card mountain-timeline-card">
+              <div className="mountain-chart-heading">
+                <div>
+                  <h3>Historical Expedition Timeline</h3>
+                  <p>
+                    Year-wise comparison of recorded expedition outcomes
+                  </p>
+                </div>
+                <TrendingUp size={20} />
+              </div>
+
+              {yearlyData.length === 0 ? (
+                <div className="explorer-message">
+                  No year-wise expedition data available.
+                </div>
+              ) : (
+                <ResponsiveContainer width="100%" height={320}>
+                  <LineChart
+                    data={yearlyData}
+                    margin={{ top: 15, right: 20, left: 5, bottom: 5 }}
+                  >
+                    <CartesianGrid
+                      strokeDasharray="3 3"
+                      stroke="#59402d"
+                    />
+                    <XAxis
+                      dataKey="year"
+                      stroke="#c0a58b"
+                      tick={{ fill: "#c0a58b", fontSize: 11 }}
+                    />
+                    <YAxis
+                      allowDecimals={false}
+                      stroke="#c0a58b"
+                      tick={{ fill: "#c0a58b", fontSize: 11 }}
+                    />
+                    <Tooltip
+                      contentStyle={{
+                        background: "#2b1d16",
+                        border: "1px solid #59402d",
+                        borderRadius: "10px",
+                        color: "#f7ebdd",
+                      }}
+                    />
+                    <Line
+                      type="monotone"
+                      dataKey="expeditions"
+                      name="Total Expeditions"
+                      stroke="#e49a45"
+                      strokeWidth={3}
+                      dot={{ r: 3 }}
+                    />
+                    <Line
+                      type="monotone"
+                      dataKey="successful"
+                      name="Successful"
+                      stroke="#8dbb83"
+                      strokeWidth={2}
+                      dot={{ r: 3 }}
+                    />
+                    <Line
+                      type="monotone"
+                      dataKey="unsuccessful"
+                      name="No recorded success"
+                      stroke="#bd6840"
+                      strokeWidth={2}
+                      dot={{ r: 3 }}
+                    />
+                  </LineChart>
+                </ResponsiveContainer>
+              )}
+            </div>
+          </>
+        )}
+
+        {/* Mountain information */}
         <div className="mountain-detail-section">
           <h2>Mountain Information</h2>
 
@@ -217,7 +632,7 @@ function MountainExplorer() {
               <strong>
                 {mountain.openStatus == null
                   ? "Unavailable"
-                  : mountain.openStatus
+                  : isTrue(mountain.openStatus)
                     ? "Open"
                     : "Closed"}
               </strong>
@@ -228,7 +643,7 @@ function MountainExplorer() {
               <strong>
                 {mountain.trekking == null
                   ? "Unavailable"
-                  : mountain.trekking
+                  : isTrue(mountain.trekking)
                     ? "Available"
                     : "Not available"}
               </strong>
@@ -236,17 +651,14 @@ function MountainExplorer() {
           </div>
         </div>
 
+        {/* Expedition history table */}
         <div className="mountain-detail-section">
           <h2>
             <CalendarDays size={21} />
             Expedition History
           </h2>
 
-          {detailLoading ? (
-            <div className="explorer-message">
-              Loading expedition history...
-            </div>
-          ) : expeditions.length === 0 ? (
+          {expeditions.length === 0 ? (
             <div className="explorer-message">
               No expedition records found for this mountain.
             </div>
@@ -265,17 +677,13 @@ function MountainExplorer() {
 
                 <tbody>
                   {expeditions.map((item) => {
-                    const successful =
-                      item.success1 ||
-                      item.success2 ||
-                      item.success3 ||
-                      item.success4;
+                    const successful = isSuccessful(item);
 
                     return (
                       <tr key={item.expeditionId}>
                         <td>{item.expeditionYear || "N/A"}</td>
                         <td>{item.host || "N/A"}</td>
-                        <td>{item.season ?? "N/A"}</td>
+                        <td>{seasonName(item.season)}</td>
                         <td>{item.totalMembers ?? "N/A"}</td>
                         <td>
                           <span
@@ -285,7 +693,7 @@ function MountainExplorer() {
                                 : "expedition-status unsuccessful"
                             }
                           >
-                            {successful ? "Successful" : "Not recorded"}
+                            {successful ? "Successful" : "No recorded success"}
                           </span>
                         </td>
                       </tr>

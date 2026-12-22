@@ -23,6 +23,7 @@ import {
   ArrowUpRight,
   Activity,
   Menu,
+  GitCompareArrows,
 } from "lucide-react";
 
 import {
@@ -40,6 +41,7 @@ import ExpeditionAnalytics from "./components/ExpeditionAnalytics";
 import ClimberDirectory from "./components/ClimberDirectory";
 import MountainMap from "./components/MountainMap";
 import MLPrediction from "./components/MLPrediction";
+import PeakComparison from "./components/PeakComparison";
 
 import "./App.css";
 
@@ -346,6 +348,7 @@ function App() {
     climbers: "Climbers",
     map: "Mountain Map",
     predictions: "ML Predictions",
+    comparison: "Peak Comparison",
   };
 
   // Page Renderer
@@ -368,6 +371,9 @@ function App() {
 
       case "predictions":
         return <MLPrediction />;
+
+      case "comparison":
+        return <PeakComparison />;
 
       default:
         return renderDashboard();
@@ -393,6 +399,7 @@ function App() {
         <div className="nav-label">WORKSPACE</div>
 
         <nav className="navigation">
+
           <a
             href="#dashboard"
             className={`nav-item ${activePage === "dashboard" ? "active" : ""}`}
@@ -440,6 +447,15 @@ function App() {
           >
             <BrainCircuit size={19} /> ML Predictions
           </a>
+
+          <a
+            href="#comparison"
+            className={`nav-item ${activePage === "comparison" ? "active" : ""}`}
+            onClick={() => setActivePage("comparison")}
+          >
+            <GitCompareArrows size={19} /> Peak Comparison
+          </a>
+
         </nav>
 
         <div className="sidebar-bottom">
