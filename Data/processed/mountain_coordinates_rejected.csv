@@ -1,3 +1,9 @@
 ﻿peak_id,database_name,alternate_name,database_height_m,coordinate_name,coordinate_height_m,height_difference_m,latitude,longitude,countries,regions,source_file,review_status,name_match_type,manual_decision
 CHAN,Changla,Changla Himal,6563,Changla,6563,0.0,30.136806,82.19955,"China, Nepal",,changla.geojson,STRONG_CANDIDATE_VERIFY_LOCATION,PRIMARY_NAME,REJECTED
+JANU,Jannu,Kumbhakarna,7711,Jannu,7710,1.0,27.666667,88.033333,Nepal,"Himalaya, Sikkim-Eastern Nepal Himalaya",jannu.geojson,STRONG_CANDIDATE_VERIFY_LOCATION,PRIMARY_NAME,REJECTED
 KGUR,Kang Guru,Naurgaon,6981,Kangguru,6979,2.0,27.730869,86.789031,Nepal,"Himalaya, Central Nepal Himalaya",kangguru.geojson,STRONG_CANDIDATE_VERIFY_LOCATION,PRIMARY_NAME,REJECTED
+NAMP,Nampa,Chisel Peak,6729,Nampa,6755,26.0,30.004579,80.994939,Nepal,,nampa.geojson,MANUAL_REVIEW_ELEVATION,PRIMARY_NAME,REJECTED
+SAIP,Saipal,,7030,Saipal,7031,1.0,29.889306,81.494306,Nepal,,saipal-7031.geojson,STRONG_CANDIDATE_VERIFY_LOCATION,PRIMARY_NAME,REJECTED
+SAIP,Saipal,,7030,Saipal,7619,589.0,27.8333,81.0333,Nepal,"Himalaya, Western Nepal Himalaya",saipal.geojson,MANUAL_REVIEW_ELEVATION,PRIMARY_NAME,REJECTED
+SING,Singu Chuli,Fluted Peak,6501,Singu Chuli,6501,0.0,28.583333,83.9,Nepal,"Himalaya, Central Nepal Himalaya",singu-chuli.geojson,STRONG_CANDIDATE_VERIFY_LOCATION,PRIMARY_NAME,REJECTED
+SATO,Sat Peak,Sato Peak,6164,Sat Peak,5921,243.0,39.235541,71.910234,Tajikistan,,sat-peak.geojson,MANUAL_REVIEW_ELEVATION,PRIMARY_NAME,REJECTED

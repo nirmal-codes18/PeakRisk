@@ -38,6 +38,8 @@ import {
 import MountainExplorer from "./components/MountainExplorer";
 import ExpeditionAnalytics from "./components/ExpeditionAnalytics";
 import ClimberDirectory from "./components/ClimberDirectory";
+import MountainMap from "./components/MountainMap";
+import MLPrediction from "./components/MLPrediction";
 
 import "./App.css";
 
@@ -342,6 +344,8 @@ function App() {
     mountains: "Mountain Explorer",
     expeditions: "Expeditions",
     climbers: "Climbers",
+    map: "Mountain Map",
+    predictions: "ML Predictions",
   };
 
   // Page Renderer
@@ -358,6 +362,12 @@ function App() {
 
       case "climbers":
         return <ClimberDirectory />;
+
+      case "map":
+        return <MountainMap />;
+
+      case "predictions":
+        return <MLPrediction />;
 
       default:
         return renderDashboard();
@@ -415,11 +425,19 @@ function App() {
             <Users size={19} /> Climbers
           </a>
 
-          <a className="nav-item">
+          <a
+            href="#map"
+            className={`nav-item ${activePage === "map" ? "active" : ""}`}
+            onClick={() => setActivePage("map")}
+          >
             <Map size={19} /> Mountain Map
           </a>
 
-          <a className="nav-item">
+          <a
+            href="#predictions"
+            className={`nav-item ${activePage === "predictions" ? "active" : ""}`}
+            onClick={() => setActivePage("predictions")}
+          >
             <BrainCircuit size={19} /> ML Predictions
           </a>
         </nav>

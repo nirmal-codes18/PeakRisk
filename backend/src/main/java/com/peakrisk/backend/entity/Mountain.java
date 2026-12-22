@@ -2,6 +2,7 @@
 package com.peakrisk.backend.entity;
 
 import jakarta.persistence.*;
+import java.math.BigDecimal;
 
 @Entity
 @Table(name = "mountains")
@@ -28,6 +29,12 @@ public class Mountain {
 
     @Column(name = "region")
     private Integer region;
+
+    @Column(name = "latitude")
+    private BigDecimal latitude;
+
+    @Column(name = "longitude")
+    private BigDecimal longitude;
 
     public Mountain() {
     }
@@ -58,5 +65,13 @@ public class Mountain {
 
     public Integer getRegion() {
         return region;
+    }
+
+    public BigDecimal getLatitude() {
+        return latitude;
+    }
+
+    public BigDecimal getLongitude() {
+        return longitude;
     }
 }
