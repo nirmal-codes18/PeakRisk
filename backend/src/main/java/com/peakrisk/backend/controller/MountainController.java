@@ -3,7 +3,7 @@ package com.peakrisk.backend.controller;
 
 import com.peakrisk.backend.entity.Mountain;
 import com.peakrisk.backend.repository.MountainRepository;
-
+import com.peakrisk.backend.exception.ResourceNotFoundException;
 import org.springframework.web.bind.annotation.*;
 import java.util.List;
 import java.util.Map;
@@ -36,9 +36,11 @@ public class MountainController {
     // Get mountain by ID
     @GetMapping("/{id}")
     public Mountain getMountainById(@PathVariable String id) {
-        return mountainRepository.findById(id).orElse(null);
+        return mountainRepository.findById(id)
+                .orElseThrow(() -> new ResourceNotFoundException(
+                        "Mountain not found with ID: " + id
+                ));
     }
-
     // Get total mountain count
     @GetMapping("/count")
     public long getMountainCount() {

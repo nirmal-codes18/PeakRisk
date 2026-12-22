@@ -3,7 +3,7 @@ package com.peakrisk.backend.controller;
 
 import com.peakrisk.backend.entity.Expedition;
 import com.peakrisk.backend.repository.ExpeditionRepository;
-
+import com.peakrisk.backend.exception.ResourceNotFoundException;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
@@ -35,7 +35,10 @@ public class ExpeditionController {
 
     @GetMapping("/{id}")
     public Expedition getExpeditionById(@PathVariable Long id) {
-        return expeditionRepository.findById(id).orElse(null);
+        return expeditionRepository.findById(id)
+                .orElseThrow(() -> new ResourceNotFoundException(
+                        "Expedition not found with ID: " + id
+                ));
     }
 
     @GetMapping("/year/{year}")

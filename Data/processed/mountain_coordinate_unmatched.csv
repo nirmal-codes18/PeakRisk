@@ -1,0 +1,416 @@
+﻿peak_id,peak_name,alternate_name,height_m
+AMPG,Amphu Gyabjen,Amphu Gyabien,5630
+ANN1,Annapurna I,,8091
+ANN2,Annapurna II,,7937
+ANNE,Annapurna I East,,8026
+ANNM,Annapurna I Middle,,8051
+APIM,Api Main,,7132
+APIW,Api West,,7076
+BAUD,Baudha,,6672
+BHEM,Bhemdang Ri,Morimoto,6150
+BHRI,Bhrikuti,Damodar Himal,6476
+CHMN,Chamar North,Peak 23,7165
+CHEO,Cheo Himal,,6820
+CHOB,Chobuje,"Chobutse, Tsoboje",6686
+CHUR,Churen Himal Central,,7385
+CHUW,Chulu West,,6419
+TAPL,Taple Shikhar,Cross Peak,6447
+DHA1,Dhaulagiri I,,8167
+DHA3,Dhaulagiri III,"Nalu, Naula",7715
+DHA4,Dhaulagiri IV,,7661
+DHA5,Dhaulagiri V,,7618
+DHA6,Dhaulagiri VI,,7268
+DHAM,Dhampus,"Thapa Peak, Marpha Peak",6012
+DOGA,Dogari,,6536
+PEMK,Pemthang Karpo Ri,"Dome Blanc, Kan Karmo",6865
+EVER,Everest,"Sagarmatha, Chomolungma, Qomolungma",8849
+FANG,Fang,"Varaha Shikhar, Varaha Chuli, Finger",7647
+FIRN,Firnkopf,"Phirankoph, Firnkopf East",6730
+FIRW,Firnkopf West,Phirankoph West,6745
+GAMA,Gama Peak,,7187
+GAN1,Ganesh I,Yangra Kangri,7422
+GAN3,Ganesh III,"Salasungo, Kang Lombo, Lopsang Karbo",7043
+GAN2,Ganesh II,,7118
+GAN5,Ganesh V,,6770
+GAN6,Ganesh VI,,6908
+GANC,Ganchenpo,"Fluted Peak, Ganchempo",6378
+GAND,Gandharva Chuli,"Gandharbha, Gabelhorn Peak",6248
+GAUR,Gaurishankar,Jomo Tseringma,7135
+GHUN,Ghustang North,,6529
+GHUS,Ghustang South,"Gurja West, Paschim Himal",6465
+MATA,Matathumba,"Matatumpa, Ghyuthumba East",5767
+GHYM,Ghyuthumba Main,"Gutumpa, Pasang Peak",5806
+GIME,Gimmigela Chuli East,Twins,7007
+GLAC,Glacier Dome,"Tarke Kang, Tarke Khang",7168
+GURK,Gurkarpo Ri,,6889
+LEOE,Leonpo Gang East,Gyalgen Peak,6733
+HIME,Himalchuli East,Himalchuli Main,7893
+HIMN,Himalchuli North,,7331
+RANI,Rani Peak,"Lidanda Peak, Himalchuli Northeast",6693
+HIMW,Himalchuli West,,7540
+HNKU,Hongku Chuli,"Hunku Chuli, Pyramid Peak",6833
+HONG,Hongde,"Hangde, Hongde Himal",6556
+JAGD,Jagdula,,5761
+JETH,Jethi Bahurani,"Jettiborani, Jutibofurani",6850
+JONG,Jongsang,"Jonsong, Jhinsang",7462
+JUNC,Junction Peak,,7133
+KABD,Kabru Dome,,6600
+KABN,Kabru North,,7338
+KAG1,Kagmara I,,5978
+KAN1,Kande Hiunchuli North  I,Sisne Himal,6521
+KAN2,Kande Hiunchuli North  II,,6471
+KANC,Kangchenjunga Central,,8473
+KAND,Kande Hiunchuli,,6627
+KANS,Kangchenjunga South,,8476
+KCHN,Kangchung Nup,"Khangchung Nup, Kangcho Nup, Cholo, Abi Peak",6043
+KHON,Khongma Tse,Mehra Peak,5798
+KJER,Kanjeralwa,"Kanjirowa, Kanchen Ruwa",6612
+KJRN,Kanjiroba North,,6858
+KJRS,Kanjiroba South,Kanjiroba Main,6883
+KOTA,Kotang,"Kokthang, Kothang Kang",6148
+KTSU,Kangtsune,"Kangchunne, Kanchauni Lekh",6444
+KUSU,Kusum Kanguru,"Kusum Kang, Lamu",6370
+LEON,Leonpo Gang,"Dorje Pahad, Big White Peak",6979
+LHAS,Lha Shamma,"Lhasharma, Pinnacle Peak",6412
+MUKT,Mukut Himal,"Mukot Himal, Langru",6087
+LNPO,Langpo,Longpo,6965
+LOBW,Lobuche West,Lobuje West,6135
+LSIS,Langshisa Ri,Langsisa Ri,6412
+BTAK,Bhairab Takura,Madiya,6799
+MANN,Manaslu North,Manaslu II,6994
+MANP,Manapathi,,6380
+MARD,Mardi Himal,,5553
+MING,Mingbo Ri,,6207
+NALA,Nalakankar North,,6062
+NEPA,Nepal Peak,,7177
+NGO2,Ngojumba Kang II,,7743
+NGOJ,Ngojumba Kang I,"Ngozumba Kang, Ngozumba Ri, Tenzing Peak",7916
+NILC,Nilgiri Central,,6940
+NILS,Nilgiri South,,6839
+OMBK,Ombak Himal,,6300
+PALD,Paldor,Bharange,5903
+PARC,Parchamo,"Parchermo, Parchemuche, Pachermo",6279
+PATR,Patrasi Himal,Kande Hiunchuli North,6450
+PHUR,Phurbi Chhyachu,Phurbi Ghyachu,6637
+PAML,Pamalka,Pimu,6344
+PISA,Pisang,Jong Ri,6091
+PK29,Peak 29,"Ngadi Chuli, Dakura, Dr Harka Gurung Chuli",7871
+POIN,Pointed Peak,,5850
+POKA,Pokalde,Dolma Ri,5780
+OMBG,Ombigaichen,Puma Dablam,6340
+PYRM,Pyramid Peak,"Pathibhara Chuli, Pathibhara Khas",7140
+RAKS,Raksha Urai,Raksha Urai III,6609
+ROCN,Roc Noir,"Khangsar Kang, Khang Sar Khang",7485
+ROKA,Rokapi,Kapchuli,6468
+SAIE,Saipal East Humla,,6925
+SHA2,Shartse II,Junction Peak,7457
+SHEY,Shey Shikhar,Junction Peak,6139
+SISN,Sisne Himal,Hiunchuli Patan,5911
+SITA,Sita Chuchura,,6611
+SNOW,Snow Peak,,6530
+SPHN,Sphinx,"Pathibhara Phurba, Pathibhara East",6825
+SPH1,Sharphu I,Tanga I,6433
+SURM,Surma-Sarovar North,,6564
+TAWO,Tawoche,Taboche,6495
+TILI,Tilicho,Tilitso,7134
+TLNG,Talung,,7349
+TONG,Tongu,,6187
+TRIP,Tripura Hiunchuli,"Tripura Thumba, Hanging Glacier Peak",6553
+TSOK,Tso Karpo Kang,Tso Karpo Khang,6556
+TUKU,Tukuche,,6920
+URKM,Urkinmang,Buddha,6143
+ANID,Anidesh Chuli,White Wave Peak,6808
+TSUR,Tsaurabong Peak,"Chara Ban Peak, White Peak",6395
+YALU,Yalung Kang,Yalungkar,8505
+PASA,Pasang Lhamu Chuli,Jasemba,7350
+KANT,Kanti Himal,"Ronglai Kangri, Kaqur Kangri, Kubi Grangri",6850
+RAMT,Ramtang,,6601
+TENG,Tengkoma,Tang Kongma,6215
+RAMC,Ramtang Chang,"Wedge Peak, Chang Himal",6802
+CHRE,Churen Himal East,,7371
+CHRW,Churen Himal West,,7371
+CHRI,Chhukung Chuli,Chhukung Ri,5550
+KTOK,Kangtokal,Khang Tokal,6294
+SRKU,Serku Dolma,,6227
+NALS,Nalakankar South,,6024
+CHWT,Changwathang,,6130
+TAKP,Takphu Himal,,6395
+MALA,Malanphulan,"Melanphulan, Malangphulang, Hinku Ri",6573
+SIMN,Simnang Himal,"P2, Simnang Himal East",6251
+HCHI,Hungchhi,"Hunchhi, Chakung, Gyubanare Kang, Gyuba Tshomotse",7029
+LAMP,Lampo,"Langpo Kangri, Ganesh VI",6648
+CHUK,Chhukung Tse,,5833
+DZAN,Dzanye,Dzanaye,6581
+GAUG,Gaugiri,,6110
+TKPO,Tengkangpoche,Thyangmoche,6482
+ARNK,Arniko Chuli,Araniko Chuli,6034
+GHEN,Ghenge Liru,"Ghenye Lirung, Langtang II",6596
+KTUN,Khatung Khang,,6484
+CHAG,Chago,,6893
+NUMR,Numri,,6635
+PAND,Pandra,,6670
+DANG,Danga,,6355
+POKR,Pokharkang,Pokhar Khang,6372
+NAG1,Nangpai Gosum I,"Nagpai Gosum I, Cho Aui",7321
+KGRW,Khangri West,,6658
+PURB,Purbung Himal,Putrung,6500
+NREK,Nirekha,,6159
+NORB,Norbu Kang,Norbu Khang,6085
+LNKE,Lunchhung Kamo East,,6024
+LIK1,Linkhu Chuli Shar,"Bigphera-Go Shar, Pigpferago Shar, Linkhu Chuli I",6719
+LIK2,Linkhu Chuli Nup,"Bigphera-Go Nup, Pigpferago Nup, Linkhu Chuli II",6659
+PANT,Panalotapa,"Paniyo Tapa, Paniyo Tippa",6687
+SHAL,Shalbachum,"Salbachum, Phrul Rangtshan Ri",6707
+BOKT,Boktoh,Bokta,6114
+MOJC,Mojca,Mojka,6024
+TUTS,Tutse,"Peak 6, Nephu",6758
+NUPE,Nuptse East I,,7795
+AMOT,Amotsang,Amatson,6393
+YANS,Yansa Tsenji,"Dragpoche, Dhagpache",6567
+HIMJ,Himjung,Nemjung Goth,7092
+AMPH,Amphu I,,6740
+CHAB,Chabuk,Tsajirip,6792
+CHAK,Chako,,6704
+DOMK,Dome Kang,,7264
+GHAN,Ghhanyala Hies,,6744
+HUNK,Hunku,,6119
+KABS,Kabru South,Kabru IV,7318
+KABR,Kabru Main,Kabru Central,7412
+LASH,Lashar I,Loshar I,6842
+LAS2,Lashar II,Loshar II,6803
+NAG2,Nangpai Gosum II,"Nagpai Gosum II, Chamar",7287
+NANG,Nangamari I,,6547
+PHNH,Phungi Himal,,6538
+MARI,Mariyang,,6528
+THUL,Thulagi,Mansiri Himal,7059
+JOMS,Jomsom Himal,Jomsang Himal,6335
+BAMO,Bamongo,,6400
+CHAW,Chaw Peak,,6404
+DING,Dingjung North,"Kangkuru, Rima Mancho",6249
+KNAG,Kang Nagchugo,Khang Nagchugo,6737
+KBON,Konabon,Kambon,6570
+KHAM,Khamjung,"Khumjung, Khamjungar",6759
+KYR1,Kyungka Ri 1,Kyungya Ri 1,6599
+KYR2,Kyungka Ri 2,Kyungya Ri 2,6506
+KOJI,Kojichuwa Chuli,,6439
+LMOC,Langmoche Ri,,6552
+LCHA,Lachama Chuli,"Kubi Kangri, Kubi Dongdong",6721
+PAN1,Panpoche 1,"Pang Phunch 1, Kutang Himal",6620
+PAN2,Panpoche 2,Pang Phunch 2,6504
+PHOL,Phole,Pholesobi,6645
+PHUK,Phu Kang,Phu Khang,6694
+LNGK,Langchung Khang,Langpo Chung,6786
+PK04,Peak 4,Shershon Ri,6736
+NAM2,Nampa II,,6585
+NAM3,Nampa III,Nampa Chuli,6611
+NAMS,Nampa South,,6130
+SOBI,Sobithongie,,6652
+SHER,Shershon,Peak 3,6432
+SWAK,Swaksa Kang,,6405
+TILJ,Tilje,,6530
+TSAR,Tsartse,,6343
+YAUP,Yaupa,,6422
+TILK,Til Kang,,6369
+YOKO,Yokopahar,Nampa VIII,6423
+SALW,Saldim West,"Peak 5, Saldim Ri, Yaphu Ri",6388
+SAMD,Samdo,,6335
+PURK,Purkhung,"Purkhang, Purkung",6126
+DZAS,Dzasampatse,,6295
+SWEL,Swelokhan,,6180
+MUPK,Mustang Peak,,6229
+JING,Jinjang,"Genjang, Gajang, Jijang",6111
+JOBO,Jobo Rinjang,Jobo Ribjang,6778
+KYAB,Kyabura,,6466
+KUML,Kumlung,Kang Kuru?,6355
+DGAR,Dhaulagari,Dhaulasiri,6638
+LHAY,Lhayul Peak,,6395
+MERR,Merra,,6334
+PBUK,Pabuk Kang,Kangata,6244
+YANK,Yanme Kang,Yanme Khang,6206
+DANS,Danphe Shail,Danfe Shail,6103
+GAN7,Ganesh VII,,6350
+THOR,Thorong Peak,Thorung Peak,6144
+CHKA,Chamar Kang,"Chharka, Kangtega",6060
+NUPK,Nupche Kang,"Friendship Peak, Nupche Himal",6576
+PUCH,Punchen Himal,Puchen Himal,6049
+KAKU,Kang Kuru,,6344
+AMPM,Amphu Middle,Amphu North,6202
+LUGU,Lugula,,6899
+BHRS,Bhrikuti Shail,,6361
+MYAG,Myagdi Matha,,6273
+TOBS,Tobsar,Tabsar,6065
+DINS,Dingjung Ri,Dingjung Ri South,6196
+DUDH,Dudh Kundali,"Dui Tal Chuli, Two Lakes Peak",6045
+KAGA,Kanta Gaton,Kangfu Gaton,5910
+KAPT,Kaptang,,5965
+ROMA,Roma,,5407
+RIPI,Ripimo Shar,"Khang Karpo, Kang Karpo",6647
+TSIS,Tsisima,"Chijima, MDM Peak",6196
+TAWA,Tawa,,6110
+URMA,Urkema,"Baden Powell Scout Peak, Urgyenma",5890
+MPNE,Manapathi NE,,6384
+JASG,Jasemba Goth,Dzasampa Kang,6730
+GOJN,Gojung,Mugu Chuli,6310
+NAN2,Nangamari II,,6209
+DRAG,Dragmorpa Ri,Thakmarpo Ri,6185
+SYKG,Syaokang,,5929
+BIJO,Bijora Hiunchuli,,6111
+CHUB,Chhuboche,,5606
+LUNW,Lunag West,Rongshar Ri II,6492
+DOMO,Domo,Jongsang SE Peak,7447
+LUN2,Lunag II,,6812
+TRIA,Triangle Peak,,6484
+KASI,Kasi Dalpha,,6386
+NPHU,Narphu,,5921
+POTA,Pota Himal North,Peak Hawley,6182
+PANN,Pangbuk North,Jobo LeCoultre,6478
+MUST,Mustang Himal,,6195
+MNSL,Mansail,Manshail,6235
+CPHU,Chhochenphu Himal,,6260
+TANK,Tankya I,,6305
+GORK,Gorakh Khang,,6254
+RAUN,Raungsiyar,,6224
+LDAK,Langdak,,6220
+TKRE,Takargo East,"Thakar Go East, Dragker-go East",6152
+OMIT,Omitso Go,Omi Tso Go,6332
+CBAM,Chhopa Bamare,Chomo Pamari,6109
+YALW,Yalung Kang West,,8077
+KANN,Kangchenjunga North,,7938
+KBNE,Kangbachen East,Kambachen East,7780
+HERZ,Herzog Peak,Khangsar Khang West,7555
+GANW,Gangapurna West,"Lachenal Peak, Asapurna",7140
+NGAP,Nepal Gap Peak,Nepal Gyap Peak,7007
+GAUS,Gaurishankar South,Gauri,7010
+BURK,Burke Kang,Burke Khang,6942
+HMLE,Himlung East,,6932
+YNGS,Yangra Kangri South,"Yangra South, Ganesh I South",6863
+NUPL,Nup La Kang,Nupla Khang,6861
+CHUM,Chumbu,,6859
+PHUG,Phu Kang Go,"Phu Khang Go, Athahra Saya Khola Himal",6767
+GURA,Guras,Gurans,6744
+THRK,Tharke Kang,Tharke Khang,6710
+HUGO,Hulang Go,,6687
+SHNW,Shershon Northwest,,6682
+ROLK,Rolwaling Kang,Rolwaling Khang,6664
+YARW,Yarwa,,6644
+YANG,Yangri,Jugal,6535
+LCHN,Lachama North,,6628
+CHNG,Changdi,,6623
+GOLD,Goldum Peak,Pangri Goldumba,6632
+THOC,Thoche Go,,6602
+KCHS,Kangchung Shar,"Khangchung, Kangcho Shar, UIAA Peak",6063
+PHUN,Phu Kang North,Phu Khang North,6580
+PTHE,Pethangtse East,,6572
+PHNG,Phungi,,6524
+KNTE,Kanti Himal East,,6516
+JARK,Jarkya,,6473
+MARW,Mariyang West,,6455
+MAYT,Mayonthang Kang,Mayun Thang Khang,6449
+LNJU,Langju,Lajo Dada,6426
+JYAC,Jyachhung,,6388
+GYLA,Gyala,,6363
+DOLM,Dolma Khang,Tseringma,6332
+KAIP,Kaipuchonam,,6329
+LDNG,Langdung,Ripumutse,6326
+DZA2,Dzanye II,,6318
+PAMA,Pama Himal,,6300
+PERH,Peri Himal,,6296
+TAKL,Takla Kang,Takla Khang,6276
+KOGN,Kogi Khang North,,6275
+ASAJ,Asajya Tuppa,,6265
+KOJS,Kojichuwa South,,6264
+PKAR,Pankar Himal,,6264
+SAUL,Saula,,6235
+YARA,Yara Chuli,Yala Chuli,6236
+RHIM,Rhimbu,,6210
+SANC,Sanctuary Peak,,6207
+LASA,Lasa,,6189
+PERI,Peri,,6174
+DWIJ,Dwijen Himal,,6169
+JABR,Jabou Ri,,6166
+BEDG,Beding Go,Bedding Go,6125
+TAKN,Takphu North,,6142
+BHUL,Bhulu Lhasa,,6102
+LNAK,Lhonak,Rifil Peak,6070
+ROLM,Rolmi,,6056
+ACHN,Aichyn,"Aychin, Ashvin",6055
+ARDN,Ardang,Chyoro Ri,6034
+LUNG,Lungchhung,,6043
+KHNG,Khung,,6024
+CHND,Chandi Himal,,6142
+KALI,Kali Himal,"Chota Ri, Baruntse North",6985
+DHEC,Dhechyan Khang,,6019
+EKRA,Ek Rate Danda,,6213
+GHYN,Ghyun Himal I,,6110
+GORH,Gorakh Himal,,6198
+HONK,Hongku,"Hongku Chuli Nup, Honku, Sura Peak",6764
+KARK,Karko,Kesang Khang,6015
+KARS,Karsang Khang,UAAA Peak,6476
+KHAY,Khayang,,6186
+GYLZ,Gyalzen Peak,Gyaltsen Peak,6151
+LSAM,Lungsampa,"Lung Sampa, Lumsumna",6500
+MERS,Mera South,,6064
+PASH,Pashuwo,Pashubo,6177
+TSKP,Tso Karpo,,6518
+SPH2,Sharphu II,Tanga II,6328
+SPH3,Sharphu III,Marson,6220
+SPH4,Sharphu IV,,6172
+SPH5,Sharphu V,Tanga III,6158
+SPH6,Sharphu VI,,6076
+MNSS,Mansail South,Manshail South,6248
+GDNG,Gave Ding,,6581
+NGO3,Ngojumba Kang III,Hillary Peak,7681
+KIMS,Kimshung,"Kinshung, Tsangbu Ri",6781
+PAWR,Pawar Central,Chaar Baatsa,6621
+NGOR,Nagoru,,6165
+SALD,Saldim,Peak 5,6374
+LANY,Langtang Yubra,Yubra Himal,6048
+LARK,Larkya Peak,"Granite Peak, Naike Peak",6416
+NUPW,Nuptse West II,Nuptse Nup II,7732
+TENE,Tengi Ragi Tau East,"Agole East, Angole East",6675
+NILE,Nilgiri East,,6698
+PEMR,Pemthang Ri,,6743
+FUTI,Futi Himal,,6425
+SANB,Sano Bhrikuti,,6328
+SANK,Sano Kailash,,6452
+TARS,Tarke Kang Shar,Tare Kang,7069
+KORL,Korlang Pari Tippa,Korlang Pari Tippa North,5738
+JANE,Jannu East,Khumbhakarna East,7460
+YUBR,Yubra,,6264
+LUZA,Luza,,5710
+KNTH,Kanti Himal Churau,,6419
+OMRC,Omoga Ri Chang,,6070
+DOR2,Dorje Lakpa II,Jugal Himal,6593
+YASA,Yasa Thak,"Tengi Ragi Tau South, Pahamlahaka, Pomlaca",6141
+NGOF,Nagoru Far East,,6145
+META,Metalung,"Kuirhun, Kembalung",5608
+JUG1,Jugal 1,,6591
+JUG2,Jugal 2,,6518
+JUG3,Jugal 3,,6184
+JUG4,Jugal 4,,5936
+JUG5,Jugal 5,,5922
+LNPS,Langpo South,,6857
+YLNG,Yalung Peak,,7590
+KWSR,Kwangde Shar,,6093
+KWNP,Kwangde Nup,,6035
+ROLS,Rolwaling Kang Shar,Rolwaling Khang Shar,6645
+NUPC,Nupchu,,6044
+CHUN,Chumbu North,,6822
+MAHA,Mahalanagur,,6445
+CHWE,Chaw East,,6557
+PTHN,Pathibhara Northeast,Pathibhara East,6857
+PTHS,Pathibhara Southeast,,6868
+CHNK,Changla Khang,,6581
+CHNW,Changla Khang West,,6233
+CHU1,Chhauma Peak I,,6366
+CHU2,Chhauma Peak II,,6325
+CHU3,Chhauma Peak III,,6268
+CHGN,Chungen Changma,,6229
+GHY2,Ghyun Himal II,,6029
+GHY3,Ghyun Himal III,,6027
+KOGI,Kogi Khang,Kogi Khang South,6095
+KNTC,Kanti Himal Central,,6275
+JYAL,Jyanglatunpu Peak,,6082
+KEK1,Kekyap Ri I,,6187
+KEK2,Kekyap Ri II,,6036
+LUMB,Lumbo Himal,,6250

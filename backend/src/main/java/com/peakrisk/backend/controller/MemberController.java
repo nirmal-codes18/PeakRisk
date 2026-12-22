@@ -3,7 +3,7 @@ package com.peakrisk.backend.controller;
 
 import com.peakrisk.backend.entity.Member;
 import com.peakrisk.backend.repository.MemberRepository;
-
+import com.peakrisk.backend.exception.ResourceNotFoundException;
 import org.springframework.web.bind.annotation.*;
 import java.util.List;
 import org.springframework.data.domain.Page;
@@ -32,7 +32,10 @@ public class MemberController {
 
     @GetMapping("/{id}")
     public Member getMemberById(@PathVariable Long id) {
-        return memberRepository.findById(id).orElse(null);
+        return memberRepository.findById(id)
+                .orElseThrow(() -> new ResourceNotFoundException(
+                        "Member not found with ID: " + id
+                ));
     }
 
     @GetMapping("/mountain/{peakId}")

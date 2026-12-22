@@ -1,0 +1,91 @@
+﻿peak_id,database_name,alternate_name,database_height_m,coordinate_name,coordinate_height_m,height_difference_m,latitude,longitude,countries,regions,source_file,review_status
+AMAD,Ama Dablam,Amai Dablang,6814,Ama Dablam,6856,42.0,27.861111,86.861111,Nepal,"Himalaya, Central Nepal Himalaya",ama-dablam.geojson,NAME_MATCH_REVIEW
+ANN3,Annapurna III,,7555,Annapurna III,7555,0.0,28.584583,83.989306,Nepal,,annapurna-iii.geojson,NAME_MATCH_REVIEW
+ANN4,Annapurna IV,,7525,Annapurna IV,7525,0.0,28.536807,84.083417,Nepal,,annapurna-iv.geojson,NAME_MATCH_REVIEW
+ANNS,Annapurna South,"Annapurna Dakshin, Moditse",7219,Annapurna South,7219,0.0,28.518629,83.805857,Nepal,"Himalaya, Central Nepal Himalaya",annapurna-south.geojson,NAME_MATCH_REVIEW
+BARU,Baruntse,,7152,Baruntse,7220,68.0,27.871636,86.980043,Nepal,"Himalaya, Central Nepal Himalaya",baruntse.geojson,NAME_MATCH_REVIEW
+BOBA,Bobaye,,6808,Bobaye,6808,0.0,29.957627,81.018941,Nepal,,bobaye.geojson,NAME_MATCH_REVIEW
+CHAM,Chamlang,,7321,Chamlang,7319,2.0,27.775456,86.97979,Nepal,"Himalaya, Central Nepal Himalaya",chamlang.geojson,NAME_MATCH_REVIEW
+CHAN,Changla,Changla Himal,6563,Changla,6563,0.0,30.136806,82.19955,"China, Nepal",,changla.geojson,NAME_MATCH_REVIEW
+CHOY,Cho Oyu,,8188,Cho Oyu,8201,13.0,28.094092,86.6608,Nepal,"Himalaya, Central Nepal Himalaya",cho-oyu.geojson,NAME_MATCH_REVIEW
+CHOL,Cholatse,"Tsolatse, Jobo Lhaptshan",6423,Cholatse,6440,17.0,27.919952,86.766071,Nepal,"Himalaya, Central Nepal Himalaya",cholatse.geojson,NAME_MATCH_REVIEW
+CHOP,Cho Polu,,6700,Cho Polu,6695,5.0,27.919167,86.981944,Nepal,Himalaya,cho-polu.geojson,NAME_MATCH_REVIEW
+CHUL,Chulu Central,Chulu East,6584,Chulu East,6584,0.0,28.736528,84.034583,Nepal,,chulu-east-6584.geojson,NAME_MATCH_REVIEW
+CHUG,Chukyima Go,Chugimago,6258,Chukyima Go,6259,1.0,27.832572,86.449033,Nepal,,chukyima-go.geojson,NAME_MATCH_REVIEW
+CTSE,Changtse,Everest North Peak,7583,Changtse,7580,3.0,28.0253,86.9142,China,"Himalaya, Central Nepal Himalaya",changtse.geojson,NAME_MATCH_REVIEW
+DHA2,Dhaulagiri II,,7751,Dhaulagiri II,7751,0.0,28.763407,83.387811,Nepal,,dhaulagiri-ii.geojson,NAME_MATCH_REVIEW
+DORJ,Dorje Lhakpa,,6966,Dorje Lhakpa,6966,0.0,28.175694,85.778472,Nepal,,dorje-lhakpa.geojson,NAME_MATCH_REVIEW
+DRAN,Drangnag Ri,Thaknak Ri,6757,Drangnag Ri,6801,44.0,27.939402,86.524034,Nepal,"Himalaya, Central Nepal Himalaya",drangnag-ri.geojson,NAME_MATCH_REVIEW
+DROM,Drohmo,"Domo, Longridge Peak",6881,Drohmo,6881,0.0,27.826232,88.100381,Nepal,,drohmo.geojson,NAME_MATCH_REVIEW
+GAN4,Ganesh IV,Pabil,7104,Pabil,7104,0.0,28.345416,85.079306,Nepal,,pabil.geojson,NAME_MATCH_REVIEW
+GANG,Gangapurna,,7455,Gangapurna,7545,90.0,28.605339,83.963475,Nepal,"Himalaya, Central Nepal Himalaya",gangapurna.geojson,NAME_MATCH_REVIEW
+GIMM,Gimmigela Chuli,Twins,7350,Gimmigela Chuli,7350,0.0,27.74125,88.157639,"India, Nepal",,gimmigela-chuli.geojson,NAME_MATCH_REVIEW
+GURJ,Gurja Himal,,7193,Gurja Himal,7193,0.0,28.674767,83.275396,Nepal,,gurja-himal.geojson,NAME_MATCH_REVIEW
+GYAC,Gyachung Kang,,7861,Gyachung Kang,7952,91.0,28.098194,86.744583,"Nepal, China","Himalaya, Central Nepal Himalaya",gyachung-kang.geojson,NAME_MATCH_REVIEW
+GYAJ,Gyajikang,Gyaji Khang,7074,Gyaji Kang,7038,36.0,28.734148,84.366282,Nepal,,gyaji-kang.geojson,NAME_MATCH_REVIEW
+HIML,Himlung Himal,,7126,Himlung Himal,7126,0.0,28.772558,84.423096,Nepal,,himlung-himal.geojson,NAME_MATCH_REVIEW
+HIUP,Hiunchuli,Patal Hiunchuli,6434,Hiunchuli,6441,7.0,28.510417,83.849583,Nepal,,hiunchuli.geojson,NAME_MATCH_REVIEW
+IMJA,Imjatse,Island Peak,6165,Island Peak,6180,15.0,27.920417,86.935416,Nepal,,island-peak.geojson,NAME_MATCH_REVIEW
+JANU,Jannu,Kumbhakarna,7711,Jannu,7710,1.0,27.666667,88.033333,Nepal,"Himalaya, Sikkim-Eastern Nepal Himalaya",jannu.geojson,NAME_MATCH_REVIEW
+KANB,Kangbachen,Kambachen,7902,Kangbachen,7858,44.0,27.7166,88.1105,Nepal,Himalaya,kangbachen.geojson,NAME_MATCH_REVIEW
+KANG,Kangchenjunga,,8586,Kangchenjunga,8586,0.0,27.7025,88.1483,"Nepal, India","Himalaya, Sikkim-Eastern Nepal Himalaya",kangchenjunga.geojson,NAME_MATCH_REVIEW
+KARY,Karyolung,,6530,Karyolung,6511,19.0,27.733452,86.611919,Nepal,"Himalaya, Central Nepal Himalaya",karyolung.geojson,NAME_MATCH_REVIEW
+NAYA,Naya Kanga,"Kangja Chuli, Ghanja La Chuli",5863,Naya Kanga,5846,17.0,28.168739,85.548402,Nepal,"Himalaya, Central Nepal Himalaya",naya-kanga.geojson,NAME_MATCH_REVIEW
+KGUR,Kang Guru,Naurgaon,6981,Kang Guru,6981,0.0,28.658194,84.300139,Nepal,,kang-guru.geojson,NAME_MATCH_REVIEW
+KGUR,Kang Guru,Naurgaon,6981,Kangguru,6979,2.0,27.730869,86.789031,Nepal,"Himalaya, Central Nepal Himalaya",kangguru.geojson,NAME_MATCH_REVIEW
+KHAT,Khatang,,6790,Khatang,6853,63.0,27.757697,86.595532,Nepal,,khatang.geojson,NAME_MATCH_REVIEW
+KTEG,Kangtega,"Kantega, Khangtega, Kang Taiga",6783,Kangtega,6782,1.0,27.7833,86.8167,Nepal,"Himalaya, Central Nepal Himalaya",kangtega.geojson,NAME_MATCH_REVIEW
+KWAN,Kwangde,"Kwangde Ri, Kwangde Lho",6186,Kwangde,6178,8.0,27.793193,86.643146,Nepal,Himalaya,kwangde.geojson,NAME_MATCH_REVIEW
+LAMJ,Lamjung Himal,,6983,Lamjung Himal,6983,0.0,28.489557,84.188817,Nepal,,lamjung-himal.geojson,NAME_MATCH_REVIEW
+LANG,Langtang Lirung,Langtang,7227,Langtang Lirung,7227,0.0,28.256111,85.519444,Nepal,"Himalaya, Central Nepal Himalaya",langtang-lirung.geojson,NAME_MATCH_REVIEW
+LANR,Langtang Ri,,7205,Langtang Ri,7205,0.0,28.381389,85.683611,"China, Nepal","Himalaya, Central Nepal Himalaya",langtang-ri.geojson,NAME_MATCH_REVIEW
+LHOT,Lhotse,,8516,Lhotse,8516,0.0,27.961528,86.932639,"Nepal, China","Himalaya, Central Nepal Himalaya",lhotse.geojson,NAME_MATCH_REVIEW
+LOBE,Lobuche East,Lobuje East,6119,Lobuche East,6119,0.0,27.957384,86.792737,Nepal,"Himalaya, Central Nepal Himalaya",lobuche-east.geojson,NAME_MATCH_REVIEW
+LSHR,Lhotse Shar,Lhotse II,8382,Lhotse Shar,8400,18.0,27.959028,86.94375,Nepal,"Himalaya, Central Nepal Himalaya",lhotse-shar.geojson,NAME_MATCH_REVIEW
+MACH,Machhapuchhare,,6993,Machhapuchhare,7000,7.0,28.498194,83.945417,Nepal,"Himalaya, Central Nepal Himalaya",machhapuchhare.geojson,NAME_MATCH_REVIEW
+MAK2,Makalu II,Kangchungtse,7678,Kangchungtse,7678,0.0,27.916614,87.078988,"China, Nepal",,kangchungtse.geojson,NAME_MATCH_REVIEW
+MAKA,Makalu,,8485,Makalu,8462,23.0,27.889915,87.089396,"Nepal, China","Himalaya, Central Nepal Himalaya",makalu.geojson,NAME_MATCH_REVIEW
+MANA,Manaslu,"Kutang I, Peak 30",8163,Manaslu,8156,7.0,28.549959,84.559536,Nepal,"Himalaya, Central Nepal Himalaya",manaslu.geojson,NAME_MATCH_REVIEW
+MERA,Mera Peak,"""False"" Mera Peak",6470,Mera Peak,6476,6.0,27.707083,86.870973,Nepal,,mera-peak.geojson,NAME_MATCH_REVIEW
+NAMP,Nampa,Chisel Peak,6729,Nampa,6755,26.0,30.004579,80.994939,Nepal,,nampa.geojson,NAME_MATCH_REVIEW
+NEMJ,Nemjung,,7140,Nemjung,7140,0.0,28.736528,84.417639,Nepal,,nemjung.geojson,NAME_MATCH_REVIEW
+NILN,Nilgiri North,,7061,Nilgiri North,7061,0.0,28.689418,83.744263,Nepal,,nilgiri-north.geojson,NAME_MATCH_REVIEW
+NUMB,Numbur,,6958,Numbur,6958,0.0,27.754585,86.573213,Nepal,,numbur.geojson,NAME_MATCH_REVIEW
+NUPT,Nuptse,,7864,Nuptse,7861,3.0,27.967361,86.886806,Nepal,"Himalaya, Central Nepal Himalaya",nuptse.geojson,NAME_MATCH_REVIEW
+OHMI,Ohmi Kangri,,6839,Ohmi Kangri,6839,0.0,27.897044,87.964297,"China, Nepal",,ohmi-kangri.geojson,NAME_MATCH_REVIEW
+PANG,Pangbuk Ri,,6625,Pangbuk Ri,6625,0.0,28.004364,86.519005,Nepal,,pangbuk-ri.geojson,NAME_MATCH_REVIEW
+PETH,Pethangtse,,6739,Pethangtse,6738,1.0,27.95745,87.01601,"Nepal, People's Republic of China","Himalaya, Central Nepal Himalaya",pethangtse.geojson,NAME_MATCH_REVIEW
+PUMO,Pumori,,7138,Pumori,7161,23.0,28.015556,86.828056,Nepal,"Himalaya, Central Nepal Himalaya",pumori.geojson,NAME_MATCH_REVIEW
+PUTH,Putha Hiunchuli,Dhaulagiri VII,7246,Putha Hiunchuli,7246,0.0,28.7475,83.145833,Nepal,"Himalaya, Central Nepal Himalaya",putha-hiunchuli.geojson,NAME_MATCH_REVIEW
+RAMD,Ramdung,Ramdong Go,5900,Ramdung,5925,25.0,27.819542,86.431274,Nepal,"Himalaya, Central Nepal Himalaya",ramdung.geojson,NAME_MATCH_REVIEW
+RATH,Rathong,,6682,Rathong,6680,2.0,27.594235,88.088842,India,,rathong.geojson,NAME_MATCH_REVIEW
+SAIP,Saipal,,7030,Saipal,7031,1.0,29.889306,81.494306,Nepal,,saipal-7031.geojson,NAME_MATCH_REVIEW
+SAIP,Saipal,,7030,Saipal,7619,589.0,27.8333,81.0333,Nepal,"Himalaya, Western Nepal Himalaya",saipal.geojson,NAME_MATCH_REVIEW
+SHAR,Shartse,"Peak 38, Shanti Shikhar",7591,Shar Tse,7457,134.0,27.949439,86.983597,Nepal,,shar-tse.geojson,NAME_MATCH_REVIEW
+SING,Singu Chuli,Fluted Peak,6501,Singu Chuli,6501,0.0,28.583333,83.9,Nepal,"Himalaya, Central Nepal Himalaya",singu-chuli.geojson,NAME_MATCH_REVIEW
+KIRA,Kirat Chuli,Tent Peak,7362,Kirat Chuli,7365,3.0,27.788472,88.194583,"India, Nepal",,kirat-chuli.geojson,NAME_MATCH_REVIEW
+THAM,Thamserku,Tramserku,6618,Thamserku,6623,5.0,27.790278,86.7875,Nepal,"Himalaya, Central Nepal Himalaya",thamserku.geojson,NAME_MATCH_REVIEW
+THAR,Tharpu Chuli,Tent Peak,5695,Tharpu Chuli,5500,195.0,28.561667,83.890278,Nepal,"Himalaya, Central Nepal Himalaya",tharpu-chuli.geojson,NAME_MATCH_REVIEW
+RATC,Ratna Chuli,,7035,Ratna Chuli,7035,0.0,28.864861,84.374894,"China, Nepal",Himalaya,ratna-chuli.geojson,NAME_MATCH_REVIEW
+LING,Lingtren,,6713,Lingtren,6714,1.0,28.027554,86.855249,"People's Republic of China, Nepal","Himalaya, Central Nepal Himalaya",lingtren.geojson,NAME_MATCH_REVIEW
+LHOM,Lhotse Middle,Lhotse Intermediate,8410,Lhotse middle,8430,20.0,27.959028,86.94375,"China, Nepal","Himalaya, Central Nepal Himalaya",lhotse-middle.geojson,NAME_MATCH_REVIEW
+SARI,Saribung,Selibung,6328,Saribung,6346,18.0,28.743333,84.025556,Nepal,"Himalaya, Central Nepal Himalaya",saribung.geojson,NAME_MATCH_REVIEW
+NAUL,Naulekh,,6340,Naulekh,6363,23.0,27.687435,86.90164,Nepal,,naulekh.geojson,NAME_MATCH_REVIEW
+CHEK,Chekigo,,6257,Chekigo,6257,0.0,27.90815,86.415523,"Nepal, China",,chekigo.geojson,NAME_MATCH_REVIEW
+PK41,Peak 41,"""True"" Mera Peak",6648,Peak 41,6654,6.0,27.774395,86.908044,Nepal,,peak-41.geojson,NAME_MATCH_REVIEW
+KYAZ,Kyazo Ri,Kyajo Ri,6151,Kyajo Ri,6186,35.0,27.909067,86.671287,Nepal,,kyajo-ri.geojson,NAME_MATCH_REVIEW
+KGRI,Khangri Shar,,6792,Khangri Shar,6811,19.0,28.01956,86.816025,"Nepal, China","Himalaya, Central Nepal Himalaya",khangri-shar.geojson,NAME_MATCH_REVIEW
+TASH,Tashi Kang,Tashi Khang,6386,Tashi Kang,6386,0.0,28.852846,83.629383,Nepal,,tashi-kang.geojson,NAME_MATCH_REVIEW
+TENR,Tengi Ragi Tau,"Agole, Angole",6938,Tengi Ragi Tau,6943,5.0,27.858054,86.553674,Nepal,,tengi-ragi-tau.geojson,NAME_MATCH_REVIEW
+KYAS,Kyashar,"Peak 43, Tangnag Tseng",6770,Kyashar,6769,1.0,27.755681,86.822394,Nepal,,kyashar.geojson,NAME_MATCH_REVIEW
+KHUM,Khumbutse,,6639,Khumbutse,6636,3.0,28.021492,86.872416,People's Republic of China,"Himalaya, Central Nepal Himalaya",khumbutse.geojson,NAME_MATCH_REVIEW
+PLNG,Palung,Palung Ri,7012,Palung Ri,7013,1.0,28.129061,86.643994,China,"Himalaya, Central Nepal Himalaya",palung-ri.geojson,NAME_MATCH_REVIEW
+JANK,Janak Chuli,"Janak, Outlier",7041,Janak Chuli,7041,0.0,27.87308,88.09088,"China, Nepal",,janak-chuli.geojson,NAME_MATCH_REVIEW
+PANB,Panbari,,6905,Panbari,6887,18.0,28.719028,84.482083,Nepal,,panbari.geojson,NAME_MATCH_REVIEW
+TKRG,Takargo,Dragker-go,6771,Takargo,6771,0.0,27.875161,86.508752,Nepal,,takargo.geojson,NAME_MATCH_REVIEW
+CHIV,Chhiv Himal,Chhib Himal,6650,Chhiv Himal,6591,59.0,28.873921,84.159714,Nepal,,chhiv-himal.geojson,NAME_MATCH_REVIEW
+YAKA,Yakawa Kang,,6482,Yakawa Kang,6482,0.0,28.80875,83.942083,Nepal,,yakawa-kang.geojson,NAME_MATCH_REVIEW
+PHAR,Pharilapcha,,6017,Pharilapcha,6017,0.0,27.929525,86.680772,Nepal,Himalaya,pharilapcha.geojson,NAME_MATCH_REVIEW
+LUNR,Lunag Ri,"Lunag I, Rongshar Ri I, Ondrej Peak",6895,Lunag Ri,6895,0.0,28.051718,86.550101,Nepal,,lunag-ri.geojson,NAME_MATCH_REVIEW
+CHMR,Chamar,Shringi Himal,7161,Chamar,7165,4.0,28.555139,84.943472,Nepal,,chamar.geojson,NAME_MATCH_REVIEW
+SATO,Sat Peak,Sato Peak,6164,Sat Peak,5921,243.0,39.235541,71.910234,Tajikistan,,sat-peak.geojson,NAME_MATCH_REVIEW

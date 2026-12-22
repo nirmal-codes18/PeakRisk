@@ -1,0 +1,11 @@
+﻿peak_id,database_name,alternate_name,database_height_m,coordinate_name,coordinate_height_m,height_difference_m,latitude,longitude,countries,regions,source_file,review_status,name_match_type,manual_decision
+ANN3,Annapurna III,,7555,Annapurna III,7555,0.0,28.584583,83.989306,Nepal,,annapurna-iii.geojson,STRONG_CANDIDATE_VERIFY_LOCATION,PRIMARY_NAME,ACCEPTED
+ANN4,Annapurna IV,,7525,Annapurna IV,7525,0.0,28.536807,84.083417,Nepal,,annapurna-iv.geojson,STRONG_CANDIDATE_VERIFY_LOCATION,PRIMARY_NAME,ACCEPTED
+ANNS,Annapurna South,"Annapurna Dakshin, Moditse",7219,Annapurna South,7219,0.0,28.518629,83.805857,Nepal,"Himalaya, Central Nepal Himalaya",annapurna-south.geojson,STRONG_CANDIDATE_VERIFY_LOCATION,PRIMARY_NAME,ACCEPTED
+BOBA,Bobaye,,6808,Bobaye,6808,0.0,29.957627,81.018941,Nepal,,bobaye.geojson,STRONG_CANDIDATE_VERIFY_LOCATION,PRIMARY_NAME,ACCEPTED
+CHAM,Chamlang,,7321,Chamlang,7319,2.0,27.775456,86.97979,Nepal,"Himalaya, Central Nepal Himalaya",chamlang.geojson,STRONG_CANDIDATE_VERIFY_LOCATION,PRIMARY_NAME,ACCEPTED
+CHOP,Cho Polu,,6700,Cho Polu,6695,5.0,27.919167,86.981944,Nepal,Himalaya,cho-polu.geojson,STRONG_CANDIDATE_VERIFY_LOCATION,PRIMARY_NAME,ACCEPTED
+CHUG,Chukyima Go,Chugimago,6258,Chukyima Go,6259,1.0,27.832572,86.449033,Nepal,,chukyima-go.geojson,STRONG_CANDIDATE_VERIFY_LOCATION,PRIMARY_NAME,ACCEPTED
+CTSE,Changtse,Everest North Peak,7583,Changtse,7580,3.0,28.0253,86.9142,China,"Himalaya, Central Nepal Himalaya",changtse.geojson,STRONG_CANDIDATE_VERIFY_LOCATION,PRIMARY_NAME,ACCEPTED
+DHA2,Dhaulagiri II,,7751,Dhaulagiri II,7751,0.0,28.763407,83.387811,Nepal,,dhaulagiri-ii.geojson,STRONG_CANDIDATE_VERIFY_LOCATION,PRIMARY_NAME,ACCEPTED
+KGUR,Kang Guru,Naurgaon,6981,Kang Guru,6981,0.0,28.658194,84.300139,Nepal,,kang-guru.geojson,STRONG_CANDIDATE_VERIFY_LOCATION,PRIMARY_NAME,ACCEPTED

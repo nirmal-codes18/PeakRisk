@@ -1,0 +1,1583 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'Inter', sans-serif;
+  color: #e8eef7;
+  background: #091321;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: #091321;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  background: #091321;
+}
+
+/* Sidebar */
+
+.sidebar {
+  width: 255px;
+  min-height: 100vh;
+  background: #0e1b2c;
+  border-right: 1px solid #1c2b3e;
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 10px;
+  margin-bottom: 55px;
+}
+
+.brand-icon {
+  width: 44px;
+  height: 44px;
+  background: #183b5a;
+  color: #70c0f5;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+}
+
+.brand h2 {
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+}
+
+.brand span {
+  display: block;
+  color: #7890a9;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  margin-top: 4px;
+}
+
+.nav-label {
+  color: #71859c;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  padding: 0 12px;
+  margin-bottom: 15px;
+}
+
+.navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px 12px;
+  border-radius: 9px;
+  color: #9aabc0;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.nav-item:hover {
+  background: #192c41;
+  color: #ffffff;
+}
+
+.nav-item.active {
+  background: #183a59;
+  color: #78c5fa;
+  font-weight: 600;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+}
+
+.sidebar-status {
+  background: #14263a;
+  border: 1px solid #263a50;
+  padding: 15px;
+  margin-top: 25px;
+  border-radius: 10px;
+  font-size: 11px;
+  color: #c4d3e4;
+}
+
+.status-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: #43d49b;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.sidebar-status small {
+  display: block;
+  color: #778da5;
+  margin-top: 9px;
+}
+
+/* Main content */
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.topbar {
+  height: 76px;
+  padding: 0 38px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #1b2a3d;
+  background: #0c1929;
+}
+
+.breadcrumb {
+  font-size: 12px;
+  color: #8da0b6;
+}
+
+.breadcrumb span {
+  color: #52677e;
+  margin: 0 10px;
+}
+
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icon-button {
+  background: transparent;
+  border: none;
+  color: #a5b6c9;
+  padding: 7px;
+}
+
+.icon-button:hover {
+  color: #70c0f5;
+}
+
+.avatar {
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #244969;
+  color: #bce4ff;
+  font-weight: 700;
+}
+
+.mobile-brand {
+  display: none;
+}
+
+/* Dashboard */
+
+.dashboard-content {
+  max-width: 1600px;
+  margin: auto;
+  padding: 40px;
+}
+
+.welcome-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #65baf2;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 14px;
+}
+
+.welcome-section h1 {
+  font-size: clamp(24px, 3vw, 31px);
+  letter-spacing: -1px;
+  margin-bottom: 10px;
+}
+
+.welcome-section p,
+.section-heading p {
+  font-size: 12px;
+  color: #91a3b8;
+  line-height: 1.7;
+}
+
+.date-chip,
+.section-tag {
+  border: 1px solid #29415a;
+  color: #a8c4dc;
+  background: #12243a;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+/* Statistics cards */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+  margin-bottom: 42px;
+}
+
+.stat-card {
+  background: #101f31;
+  border: 1px solid #20334a;
+  border-radius: 13px;
+  padding: 21px;
+  transition: 0.2s;
+}
+
+.stat-card:hover {
+  border-color: #4387b6;
+  transform: translateY(-3px);
+}
+
+.stat-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #9aacc0;
+  font-size: 12px;
+}
+
+.stat-icon {
+  width: 37px;
+  height: 37px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  color: #75c4f5;
+  background: #193a57;
+}
+
+.stat-card h2 {
+  font-size: 29px;
+  letter-spacing: -1px;
+  margin: 19px 0 8px;
+}
+
+.stat-note {
+  font-size: 11px;
+  color: #8297ad;
+}
+
+/* Analytics */
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.section-heading h2 {
+  font-size: 19px;
+  margin-bottom: 7px;
+}
+
+.analytics-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(270px, 1fr);
+  gap: 18px;
+}
+
+.panel {
+  background: #101f31;
+  border: 1px solid #20334a;
+  border-radius: 13px;
+  padding: 23px;
+  min-width: 0;
+}
+
+.panel-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.panel-heading h3 {
+  font-size: 14px;
+  margin-bottom: 7px;
+}
+
+.panel-heading p {
+  color: #8196ad;
+  font-size: 11px;
+}
+
+.more-button {
+  background: #192e43;
+  border: 1px solid #2b425b;
+  color: #9fcdf0;
+  border-radius: 7px;
+  padding: 7px;
+}
+
+.chart-container {
+  width: 100%;
+  height: 290px;
+  margin-top: 25px;
+}
+
+.insight-icon {
+  color: #72c4f5;
+  background: #193b58;
+  padding: 10px;
+  border-radius: 9px;
+}
+
+.insight-item {
+  display: flex;
+  gap: 13px;
+  margin-top: 26px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #24374b;
+}
+
+.insight-number {
+  color: #68bdf3;
+  font-size: 11px;
+  font-weight: 700;
+  padding-top: 2px;
+}
+
+.insight-item strong {
+  font-size: 12px;
+}
+
+.insight-item p {
+  font-size: 11px;
+  color: #91a3b8;
+  line-height: 1.7;
+  margin-top: 6px;
+}
+
+.insight-footer {
+  margin-top: 18px;
+  color: #71869d;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  color: #71869d;
+  font-size: 10px;
+  margin-top: 38px;
+  padding: 20px 0;
+  border-top: 1px solid #1c2c40;
+}
+
+/* Responsive layout */
+
+@media (max-width: 1100px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .analytics-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .sidebar {
+    display: none;
+  }
+
+  .topbar {
+    height: 65px;
+    padding: 0 17px;
+  }
+
+  .mobile-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+  }
+
+  .breadcrumb {
+    display: none;
+  }
+
+  .top-actions {
+    gap: 8px;
+  }
+
+  .dashboard-content {
+    padding: 25px 16px;
+  }
+
+  .welcome-section {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .stat-card {
+    padding: 15px;
+  }
+
+  .stat-card h2 {
+    font-size: 23px;
+  }
+
+  .stat-top {
+    font-size: 10px;
+  }
+
+  .stat-icon {
+    width: 31px;
+    height: 31px;
+  }
+
+  .panel {
+    padding: 17px;
+  }
+
+  .chart-container {
+    height: 250px;
+  }
+
+  .footer {
+    flex-direction: column;
+  }
+}
+
+
+/* =================================
+   MOUNTAIN EXPLORER - PREMIUM UI
+================================= */
+
+.mountain-explorer {
+  width: 100%;
+  animation: explorerFade 0.4s ease;
+}
+
+@keyframes explorerFade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.explorer-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.explorer-heading h1 {
+  font-size: clamp(28px, 4vw, 36px);
+  color: #f1f6fc;
+  margin: 14px 0 8px;
+  letter-spacing: -1.2px;
+}
+
+.explorer-heading p {
+  color: #91a4ba;
+  font-size: 14px;
+}
+
+.explorer-count {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 20px;
+  background: linear-gradient(135deg, #142b43, #102237);
+  border: 1px solid #29445f;
+  border-radius: 14px;
+  color: #75c2fa;
+  font-weight: 600;
+}
+
+.explorer-filters {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) 190px 220px;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.explorer-search,
+.explorer-select {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 52px;
+  padding: 0 16px;
+  border-radius: 12px;
+  background: #101f31;
+  border: 1px solid #263c54;
+  color: #7caed7;
+  transition: 0.25s ease;
+}
+
+.explorer-search:focus-within,
+.explorer-select:focus-within {
+  border-color: #54a8e8;
+  box-shadow: 0 0 0 3px rgba(84, 168, 232, 0.1);
+}
+
+.explorer-search input,
+.explorer-select select {
+  width: 100%;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #e7eef7;
+  font-size: 13px;
+}
+
+.explorer-search input::placeholder {
+  color: #71849a;
+}
+
+.explorer-select select {
+  cursor: pointer;
+}
+
+.explorer-select option {
+  background: #142337;
+  color: #fff;
+}
+
+.explorer-message {
+  padding: 55px 20px;
+  text-align: center;
+  color: #91a4ba;
+  background: #101f31;
+  border: 1px solid #263c54;
+  border-radius: 16px;
+}
+
+.explorer-message.error {
+  color: #ff8585;
+}
+
+.mountain-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.mountain-card {
+  position: relative;
+  display: flex;
+  gap: 17px;
+  min-width: 0;
+  padding: 22px;
+  background: linear-gradient(145deg, #14263b, #0e1c2d);
+  border: 1px solid #263d55;
+  border-radius: 17px;
+  overflow: hidden;
+  transition: transform 0.25s ease, border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.mountain-card::after {
+  content: "";
+  position: absolute;
+  width: 110px;
+  height: 110px;
+  right: -55px;
+  top: -55px;
+  background: rgba(70, 157, 222, 0.09);
+  border-radius: 50%;
+  transition: 0.3s ease;
+}
+
+.mountain-card:hover {
+  transform: translateY(-5px);
+  border-color: #4b96ce;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.mountain-card:hover::after {
+  transform: scale(1.5);
+}
+
+.mountain-card-icon {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  color: #75c2fa;
+  background: linear-gradient(145deg, #1c3b59, #152b43);
+  border: 1px solid #315474;
+}
+
+.mountain-card-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.mountain-region {
+  display: inline-block;
+  color: #71b9ed;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 9px;
+}
+
+.mountain-card-content h3 {
+  color: #f0f5fb;
+  font-size: 17px;
+  line-height: 1.4;
+  margin-bottom: 11px;
+  overflow-wrap: anywhere;
+}
+
+.mountain-location {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #879bb1;
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+
+.mountain-location svg {
+  flex-shrink: 0;
+  color: #65aee4;
+}
+
+.mountain-height {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 9px;
+  padding-top: 14px;
+  border-top: 1px solid #263b51;
+}
+
+.mountain-height strong {
+  color: #79c5fb;
+  font-size: 21px;
+  letter-spacing: -0.5px;
+}
+
+.mountain-height span {
+  color: #8195aa;
+  font-size: 11px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 1100px) {
+  .mountain-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .explorer-filters {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .explorer-search {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 650px) {
+  .explorer-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .explorer-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .explorer-search {
+    grid-column: auto;
+  }
+
+  .mountain-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mountain-card {
+    padding: 17px;
+  }
+}
+
+
+/* Mountain detail page */
+
+.mountain-back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 15px;
+  margin-bottom: 22px;
+  border: 1px solid #29445f;
+  border-radius: 10px;
+  background: #14263b;
+  color: #a9c8e3;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.mountain-back-button:hover {
+  background: #1b3652;
+  color: #fff;
+}
+
+.mountain-detail-hero {
+  min-height: 220px;
+  padding: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-radius: 20px;
+  border: 1px solid #294965;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(73, 156, 220, .2), transparent 35%),
+    linear-gradient(120deg, #142e49, #102033);
+  margin-bottom: 22px;
+}
+
+.detail-hero-content h1 {
+  color: #f1f7ff;
+  font-size: clamp(28px, 4vw, 42px);
+  margin: 15px 0;
+}
+
+.detail-hero-content p {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #a8bed3;
+}
+
+.detail-hero-icon {
+  color: #72b9ed;
+  opacity: .75;
+  padding: 25px;
+}
+
+.mountain-detail-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 24px;
+}
+
+.detail-stat-card {
+  padding: 21px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 1px solid #273e56;
+  border-radius: 15px;
+  background: #101f31;
+}
+
+.detail-stat-card svg {
+  color: #70baf0;
+}
+
+.detail-stat-card span,
+.mountain-info-grid span {
+  color: #91a5ba;
+  font-size: 12px;
+}
+
+.detail-stat-card strong {
+  color: #f1f6fc;
+  font-size: 24px;
+}
+
+.detail-stat-card small {
+  color: #748ba2;
+  font-size: 11px;
+}
+
+.mountain-detail-section {
+  padding: 25px;
+  margin-bottom: 22px;
+  border: 1px solid #273e56;
+  border-radius: 16px;
+  background: #101f31;
+}
+
+.mountain-detail-section h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #eaf3fc;
+  font-size: 19px;
+  margin-bottom: 22px;
+}
+
+.mountain-info-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.mountain-info-grid div {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.mountain-info-grid strong {
+  color: #e3edf7;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.expedition-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.expedition-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.expedition-table th {
+  padding: 14px;
+  color: #8ea9c2;
+  background: #172a40;
+  font-size: 12px;
+}
+
+.expedition-table td {
+  padding: 14px;
+  color: #d3dfeb;
+  border-bottom: 1px solid #263a50;
+  font-size: 13px;
+}
+
+.expedition-status {
+  display: inline-block;
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+.expedition-status.success {
+  color: #75d5a0;
+  background: rgba(65, 180, 115, .12);
+}
+
+.expedition-status.unsuccessful {
+  color: #e9bd78;
+  background: rgba(220, 165, 70, .12);
+}
+
+.mountain-card-button {
+  width: 100%;
+  text-align: left;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.mountain-view-link {
+  display: block;
+  color: #72baf0;
+  font-size: 12px;
+  margin-top: 14px;
+}
+
+@media (max-width: 900px) {
+  .mountain-detail-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .mountain-info-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .mountain-detail-hero {
+    padding: 25px;
+  }
+
+  .detail-hero-icon {
+    display: none;
+  }
+
+  .mountain-detail-stats {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .mountain-info-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .mountain-detail-section {
+    padding: 17px;
+  }
+}
+
+
+/* ==========================================
+   PEAKRISK — HIMALAYAN GOLDEN HOUR THEME
+   Warm sunrise / sunset palette
+========================================== */
+
+:root {
+  color-scheme: dark;
+  --pr-bg: #211811;
+  --pr-sidebar: #2b1d16;
+  --pr-surface: #38251b;
+  --pr-surface-deep: #2f2018;
+  --pr-border: #59402d;
+  --pr-text: #f7ebdd;
+  --pr-muted: #c0a58b;
+  --pr-accent: #e49a45;
+  --pr-highlight: #f5c477;
+  --pr-rust: #bd6840;
+}
+
+html {
+  background: var(--pr-bg);
+}
+
+body {
+  color: var(--pr-text);
+  background:
+    radial-gradient(ellipse at 75% 0%, rgba(190, 103, 53, .16), transparent 38%),
+    radial-gradient(ellipse at 12% 35%, rgba(226, 151, 68, .07), transparent 35%),
+    linear-gradient(145deg, #211811 0%, #261a14 48%, #1c1511 100%);
+  background-attachment: fixed;
+}
+
+.app-shell {
+  color: var(--pr-text);
+  background: transparent;
+}
+
+/* Sidebar and navigation */
+.sidebar {
+  background: linear-gradient(180deg, #302017 0%, #261a14 100%);
+  border-right-color: #4b3425;
+}
+
+.brand-icon,
+.stat-icon,
+.insight-icon {
+  color: var(--pr-highlight);
+  background: linear-gradient(145deg, #694329, #4a2d1e);
+}
+
+.brand h2,
+.welcome-section h1,
+.section-heading h2,
+.panel-heading h3 {
+  color: var(--pr-text);
+}
+
+.brand span,
+.nav-label,
+.sidebar-status small {
+  color: #b09275;
+}
+
+.nav-item {
+  color: #d0b69d;
+}
+
+.nav-item:hover {
+  color: #fff2df;
+  background: #493021;
+}
+
+.nav-item.active {
+  color: #ffca79;
+  background: linear-gradient(100deg, #694329, #4b3021);
+}
+
+.sidebar-status {
+  color: #f0ddc8;
+  background: #3a281d;
+  border-color: #65462e;
+}
+
+.status-dot {
+  background: #a8c77a;
+}
+
+/* Top bar */
+.topbar {
+  color: var(--pr-text);
+  background: rgba(39, 27, 20, .94);
+  border-bottom-color: #4b3425;
+  backdrop-filter: blur(12px);
+}
+
+.breadcrumb {
+  color: #c3a88e;
+}
+
+.breadcrumb span {
+  color: #86694f;
+}
+
+.icon-button {
+  color: #d4b99b;
+}
+
+.icon-button:hover {
+  color: var(--pr-highlight);
+}
+
+.avatar {
+  color: #fff0dc;
+  background: linear-gradient(135deg, #c77a3c, #7d432b);
+}
+
+/* Dashboard */
+.dashboard-content {
+  color: var(--pr-text);
+}
+
+.eyebrow {
+  color: var(--pr-highlight);
+}
+
+.welcome-section p,
+.section-heading p,
+.panel-heading p {
+  color: var(--pr-muted);
+}
+
+.date-chip,
+.section-tag {
+  color: #f3c88e;
+  background: #3a281d;
+  border-color: #694a31;
+}
+
+/* Cards and analytics panels */
+.stat-card,
+.panel,
+.detail-stat-card,
+.mountain-detail-section {
+  color: var(--pr-text);
+  background: linear-gradient(145deg, #3a281e, #302118);
+  border-color: var(--pr-border);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, .12);
+}
+
+.stat-card:hover {
+  border-color: #c98243;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, .2);
+}
+
+.stat-top,
+.stat-note,
+.insight-item p,
+.insight-footer {
+  color: var(--pr-muted);
+}
+
+.stat-icon {
+  color: var(--pr-highlight);
+}
+
+.insight-item {
+  border-bottom-color: #59402d;
+}
+
+.insight-number {
+  color: var(--pr-highlight);
+}
+
+.more-button {
+  color: #f3c88e;
+  background: #4a3021;
+  border-color: #765033;
+}
+
+.chart-container {
+  color: var(--pr-muted);
+}
+
+/* Recharts labels, grid and tooltip */
+.recharts-cartesian-axis-tick-value {
+  fill: #c5a98d;
+}
+
+.recharts-cartesian-grid line {
+  stroke: #59402d;
+}
+
+.recharts-tooltip-wrapper .recharts-default-tooltip {
+  color: #f7ebdd !important;
+  background: #38251b !important;
+  border: 1px solid #805535 !important;
+  border-radius: 10px;
+}
+
+/* Footer */
+.footer {
+  color: #ad9277;
+  border-top-color: #4b3425;
+}
+
+/* Mountain explorer */
+.explorer-heading h1 {
+  color: var(--pr-text);
+}
+
+.explorer-heading p {
+  color: var(--pr-muted);
+}
+
+.explorer-count {
+  color: var(--pr-highlight);
+  background: linear-gradient(135deg, #583720, #3b281d);
+  border-color: #765033;
+}
+
+.explorer-search,
+.explorer-select {
+  color: var(--pr-highlight);
+  background: #34241b;
+  border-color: #60442f;
+}
+
+.explorer-search:focus-within,
+.explorer-select:focus-within {
+  border-color: var(--pr-accent);
+  box-shadow: 0 0 0 3px rgba(228, 154, 69, .13);
+}
+
+.explorer-search input,
+.explorer-select select {
+  color: var(--pr-text);
+}
+
+.explorer-search input::placeholder {
+  color: #ad9277;
+}
+
+.explorer-select option {
+  color: var(--pr-text);
+  background: #38251b;
+}
+
+.explorer-message {
+  color: var(--pr-muted);
+  background: #34241b;
+  border-color: #60442f;
+}
+
+.explorer-message.error {
+  color: #ff9b82;
+}
+
+.mountain-card {
+  background:
+    radial-gradient(circle at 100% 0%, rgba(220, 139, 64, .13), transparent 36%),
+    linear-gradient(145deg, #432c1e, #302118);
+  border-color: #60442f;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, .13);
+}
+
+.mountain-card::after {
+  background: rgba(232, 157, 75, .12);
+}
+
+.mountain-card:hover {
+  border-color: #d18a48;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, .24);
+}
+
+.mountain-card-icon {
+  color: #ffd08a;
+  background: linear-gradient(145deg, #81502e, #583720);
+  border-color: #95613a;
+}
+
+.mountain-region {
+  color: #f0b66e;
+}
+
+.mountain-card-content h3 {
+  color: #fff0df;
+}
+
+.mountain-location {
+  color: #c0a58b;
+}
+
+.mountain-location svg {
+  color: #e7a45b;
+}
+
+.mountain-height {
+  border-top-color: #60442f;
+}
+
+.mountain-height strong,
+.mountain-view-link {
+  color: #ffc477;
+}
+
+.mountain-height span {
+  color: #b99b7e;
+}
+
+/* Mountain detail page */
+.mountain-back-button {
+  color: #f4c78d;
+  background: #3b291e;
+  border-color: #765033;
+}
+
+.mountain-back-button:hover {
+  color: #fff4e6;
+  background: #563722;
+}
+
+.mountain-detail-hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 82% 18%, rgba(255, 190, 105, .32), transparent 32%),
+    radial-gradient(ellipse at 15% 100%, rgba(184, 91, 49, .28), transparent 42%),
+    linear-gradient(115deg, #6a3d27 0%, #9a5733 48%, #42291f 100%);
+  border-color: #96613b;
+  box-shadow: inset 0 1px rgba(255, 225, 183, .12),
+    0 15px 35px rgba(0, 0, 0, .18);
+}
+
+.mountain-detail-hero::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 48%;
+  pointer-events: none;
+  opacity: .2;
+  background: linear-gradient(transparent, #1e1510);
+}
+
+.detail-hero-content,
+.detail-hero-icon {
+  position: relative;
+  z-index: 1;
+}
+
+.detail-hero-content h1 {
+  color: #fff3e5;
+  text-shadow: 0 2px 18px rgba(35, 18, 10, .2);
+}
+
+.detail-hero-content p {
+  color: #f4d8ba;
+}
+
+.detail-hero-icon {
+  color: #ffd18c;
+}
+
+.detail-stat-card {
+  background: linear-gradient(145deg, #3d2a1f, #302118);
+  border-color: #60442f;
+}
+
+.detail-stat-card svg {
+  color: #f0ad60;
+}
+
+.detail-stat-card span,
+.mountain-info-grid span {
+  color: #c0a58b;
+}
+
+.detail-stat-card strong {
+  color: #fff0dc;
+}
+
+.detail-stat-card small {
+  color: #a98b70;
+}
+
+.mountain-detail-section h2 {
+  color: #fff0df;
+}
+
+.mountain-info-grid strong {
+  color: #f3dfc9;
+}
+
+/* Expedition history table */
+.expedition-table th {
+  color: #f0c58f;
+  background: #4a3021;
+}
+
+.expedition-table td {
+  color: #ead7c3;
+  border-bottom-color: #59402d;
+}
+
+.expedition-status.success {
+  color: #c5d99a;
+  background: rgba(142, 174, 91, .16);
+}
+
+.expedition-status.unsuccessful {
+  color: #ffc17c;
+  background: rgba(207, 126, 58, .17);
+}
+
+/* Warm focus and selection */
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #e49a45;
+  outline-offset: 3px;
+}
+
+::selection {
+  color: #211811;
+  background: #f5c477;
+}
+
+/* Keep warm styling responsive */
+@media (max-width: 700px) {
+  .topbar {
+    background: #2b1d16;
+  }
+}
+
+/* PeakRisk Himalayan Sunset Hero */
+.welcome-section {
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(35, 21, 14, 0.82),
+            rgba(35, 21, 14, 0.38)
+        ),
+        url("/images/peakrisk-himalayan-sunset.png") !important;
+
+    background-size: cover !important;
+    background-position: center 48% !important;
+    background-repeat: no-repeat !important;
+
+    min-height: 220px;
+    padding: 38px 42px;
+    border: 1px solid rgba(228, 154, 69, 0.35);
+    border-radius: 16px;
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* Expedition Analytics */
+
+.expedition-analytics {
+  width: 100%;
+}
+
+.analytics-eyebrow {
+  color: #e49a45;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.expedition-death-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin: 28px 0;
+}
+
+.expedition-death-stats .detail-stat-card {
+  background: #38251b;
+  border: 1px solid #59402d;
+  border-radius: 14px;
+  padding: 24px;
+}
+
+.expedition-death-stats .detail-stat-card h2 {
+  color: #f5c477;
+  margin-top: 12px;
+}
+
+.expedition-chart-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.expedition-chart-panel {
+  padding: 24px;
+  min-width: 0;
+}
+
+.expedition-chart-panel h3 {
+  margin-bottom: 8px;
+}
+
+.expedition-chart-panel p {
+  color: #c0a58b;
+  margin-bottom: 20px;
+}
+
+.expedition-chart {
+  width: 100%;
+  height: 300px;
+}
+
+@media (max-width: 900px) {
+  .expedition-death-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .expedition-chart-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .expedition-death-stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* =========================================
+   PEAKRISK — GLOBAL HIMALAYAN BACKGROUND
+========================================= */
+
+html,
+body {
+  min-height: 100%;
+  background: #211811;
+}
+
+body {
+  background-image:
+    linear-gradient(
+      rgba(28, 18, 12, 0.62),
+      rgba(28, 18, 12, 0.72)
+    ),
+    url("/images/peakrisk-global-bg.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+#root,
+.app-shell {
+  min-height: 100vh;
+  background: transparent !important;
+}
+
+/* Sidebar */
+.sidebar {
+  background: rgba(43, 29, 22, 0.88) !important;
+  backdrop-filter: blur(12px);
+}
+
+/* Top navigation */
+.topbar {
+  background: rgba(39, 27, 20, 0.82) !important;
+  backdrop-filter: blur(12px);
+}
+
+/* Dashboard and other page cards */
+.stat-card,
+.panel,
+.detail-stat-card,
+.mountain-card,
+.mountain-detail-section,
+.expedition-chart-panel {
+  background: rgba(56, 37, 27, 0.84) !important;
+  backdrop-filter: blur(10px);
+}
+
+/* Keep the existing Dashboard Overview image */
+.welcome-section {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(35, 21, 14, 0.82),
+      rgba(35, 21, 14, 0.38)
+    ),
+    url("/images/peakrisk-himalayan-sunset.png") !important;
+  background-size: cover !important;
+  background-position: center 48% !important;
+  background-repeat: no-repeat !important;
+}

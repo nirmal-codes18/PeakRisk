@@ -1,0 +1,3 @@
+﻿peak_id,database_name,alternate_name,database_height_m,coordinate_name,coordinate_height_m,height_difference_m,latitude,longitude,countries,regions,source_file,review_status,name_match_type,manual_decision
+CHAN,Changla,Changla Himal,6563,Changla,6563,0.0,30.136806,82.19955,"China, Nepal",,changla.geojson,STRONG_CANDIDATE_VERIFY_LOCATION,PRIMARY_NAME,REJECTED
+KGUR,Kang Guru,Naurgaon,6981,Kangguru,6979,2.0,27.730869,86.789031,Nepal,"Himalaya, Central Nepal Himalaya",kangguru.geojson,STRONG_CANDIDATE_VERIFY_LOCATION,PRIMARY_NAME,REJECTED
