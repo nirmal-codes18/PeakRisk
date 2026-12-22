@@ -1,6 +1,7 @@
 
 package com.peakrisk.backend.service;
 
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.core.ParameterizedTypeReference;
 import org.springframework.http.MediaType;
 import org.springframework.stereotype.Service;
@@ -13,9 +14,12 @@ public class MlPredictionService {
 
     private final RestClient restClient;
 
-    public MlPredictionService() {
+    public MlPredictionService(
+            @Value("${ml.service.url:http://127.0.0.1:5000}")
+            String mlServiceUrl) {
+
         this.restClient = RestClient.builder()
-                .baseUrl("http://127.0.0.1:5000")
+                .baseUrl(mlServiceUrl)
                 .build();
     }
 
